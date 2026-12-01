@@ -1,4 +1,3 @@
-
 <!--
   ================================================================
   README DE PERFIL DE GITHUB · Jesús Manuel Ndong Andeme
@@ -120,6 +119,7 @@ flowchart LR
 ```
 
 ```diff
++ feat: calculadora de hidratación diaria con JavaScript
 + feat: rediseño web de Carnicería Paco
 + feat: proyecto interactivo Tierra 3D
 + feat: juego Adivina el Mundial
@@ -144,7 +144,24 @@ flowchart LR
 
 <table>
   <tr>
-    <!-- PROYECTO 1 -->
+    <!-- PROYECTO 1: HIDRATACIÓN DIARIA ESTIMADA -->
+    <td align="center" width="50%">
+      <a href="https://ndongandemejesusmanuel01-cyber.github.io/calculadora-hidrataci-n-/">
+        <img src="./assets/project-placeholder.svg" alt="Hidratación diaria estimada" width="100%">
+      </a>
+      <br><br>
+      <b>💧 Hidratación diaria estimada</b>
+      <br>
+      Aplicación web interactiva con JavaScript que calcula la hidratación diaria estimada según peso, ejercicio y clima, con vaso animado, historial y modo oscuro.
+      <br><br>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+      <br><br>
+      <a href="https://ndongandemejesusmanuel01-cyber.github.io/calculadora-hidrataci-n-/">Ver proyecto publicado</a>
+    </td>
+
+    <!-- PROYECTO 2 -->
     <td align="center" width="50%">
       <a href="https://github.com/ndongandemejesusmanuel01-cyber?tab=repositories">
         <img src="./assets/project-placeholder.svg" alt="Carnicería Paco" width="100%">
@@ -157,8 +174,10 @@ flowchart LR
       <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
       <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
     </td>
+  </tr>
 
-    <!-- PROYECTO 2 -->
+  <tr>
+    <!-- PROYECTO 3 -->
     <td align="center" width="50%">
       <a href="https://github.com/ndongandemejesusmanuel01-cyber/Presentation">
         <img src="./assets/project-placeholder.svg" alt="Presentation" width="100%">
@@ -173,10 +192,8 @@ flowchart LR
       <br><br>
       <a href="https://github.com/ndongandemejesusmanuel01-cyber/Presentation">Ver proyecto</a>
     </td>
-  </tr>
 
-  <tr>
-    <!-- PROYECTO 3 -->
+    <!-- PROYECTO 4 -->
     <td align="center" width="50%">
       <a href="https://ndongandemejesusmanuel01-cyber.github.io/Web_animada/">
         <img src="./assets/project-placeholder.svg" alt="Tierra 3D" width="100%">
@@ -192,8 +209,10 @@ flowchart LR
       <br><br>
       <a href="https://ndongandemejesusmanuel01-cyber.github.io/Web_animada/">Ver proyecto publicado</a>
     </td>
+  </tr>
 
-    <!-- PROYECTO 4 -->
+  <tr>
+    <!-- PROYECTO 5 -->
     <td align="center" width="50%">
       <a href="https://github.com/ndongandemejesusmanuel01-cyber?tab=repositories">
         <img src="./assets/project-placeholder.svg" alt="Adivina el Mundial" width="100%">
@@ -207,10 +226,8 @@ flowchart LR
       <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
     </td>
-  </tr>
 
-  <tr>
-    <!-- PROYECTO 5 -->
+    <!-- PROYECTO 6 -->
     <td align="center" width="50%">
       <a href="https://github.com/ndongandemejesusmanuel01-cyber?tab=repositories">
         <img src="./assets/project-placeholder.svg" alt="Tienda Online" width="100%">
@@ -224,66 +241,6 @@ flowchart LR
       <img src="https://img.shields.io/badge/JDBC-4479A1?style=flat-square" alt="JDBC">
       <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
     </td>
-
-<!-- ============ 6. PROYECTOS ============ -->
-<img src="./assets/titulo-proyectos.svg" alt="$ cd ./proyectos" width="100%">
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <a href="https://github.com/ndongandemejesusmanuel01-cyber/carniceria-paco">
-        <img src="./assets/project-placeholder.svg" alt="Carnicería Paco" width="100%">
-      </a>
-      <br><br>
-      <b>Carnicería Paco</b>
-      <br>
-      Rediseño de una página web para una carnicería, con catálogo de productos, galería y contacto.
-      <br><br>
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
-      <br>
-      [Ver repositorio](https://github.com/ndongandemejesusmanuel01-cyber/carniceria-paco)
-    </td>
-
-    <td align="center" width="33%">
-      <a href="https://github.com/ndongandemejesusmanuel01-cyber/Presentation">
-        <img src="./assets/project-placeholder.svg" alt="Presentation" width="100%">
-      </a>
-      <br><br>
-      <b>Presentation</b>
-      <br>
-      Proyecto de presentación personal y desarrollo web.
-      <br><br>
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
-      <br>
-      [Ver repositorio](https://github.com/ndongandemejesusmanuel01-cyber/Presentation)
-    </td>
-
-    <td align="center" width="33%">
-      <a href="https://ndongandemejesusmanuel01-cyber.github.io/Web_animada/">
-        <img src="./assets/project-placeholder.svg" alt="Tierra 3D Web animada" width="100%">
-      </a>
-      <br><br>
-      <b>Tierra 3D — Web animada</b>
-      <br>
-      Proyecto web animado e interactivo publicado con GitHub Pages.
-      <br><br>
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
-      <br>
-      [Ver proyecto online](https://ndongandemejesusmanuel01-cyber.github.io/Web_animada/)
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <b>Más proyectos:</b>
-  <a href="https://github.com/ndongandemejesusmanuel01-cyber?tab=repositories">Explorar todos mis repositorios en GitHub</a>
-</p>
-
-<p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
-
   </tr>
 
   <tr>
@@ -296,6 +253,20 @@ flowchart LR
       <b>💨 VaperJes</b>
       <br>
       Diseño de una página web con varias secciones: inicio, servicios, galería y contacto, utilizando una hoja de estilos común.
+      <br><br>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+    </td>
+
+    <!-- PROYECTO 8 -->
+    <td align="center" width="50%">
+      <a href="https://github.com/ndongandemejesusmanuel01-cyber?tab=repositories">
+        <img src="./assets/project-placeholder.svg" alt="Sabor a Pueblo" width="100%">
+      </a>
+      <br><br>
+      <b>🍽️ Sabor a Pueblo</b>
+      <br>
+      Proyecto web desarrollado durante el curso con maquetación y funcionalidades dinámicas.
       <br><br>
       <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
       <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
@@ -330,21 +301,6 @@ flowchart LR
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=ndongandemejesusmanuel01-cyber&theme=onedark&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="Trofeos de GitHub">
 </p>
-
-<!-- ============ 8. SERPIENTE DE CONTRIBUCIONES (OPCIONAL) ============
-Para activarla, configura primero el workflow snake.yml en .github/workflows.
-Después descomenta este bloque.
--->
-
-<!--
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndongandemejesusmanuel01-cyber/ndongandemejesusmanuel01-cyber/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndongandemejesusmanuel01-cyber/ndongandemejesusmanuel01-cyber/output/github-snake.svg">
-    <img alt="Serpiente de contribuciones" src="https://raw.githubusercontent.com/ndongandemejesusmanuel01-cyber/ndongandemejesusmanuel01-cyber/output/github-snake.svg">
-  </picture>
-</p>
--->
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
 
